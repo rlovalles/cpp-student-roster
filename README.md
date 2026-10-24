@@ -8,28 +8,23 @@ I wanted to get comfortable with classes, pointers, and managing memory by hand,
 
 ## What it does
 
-The student data starts out as plain comma-separated text. The program breaks each line apart, turns it into a `Student` object, and adds it to the roster. From there it can:
+The student data starts out as plain comma-separated text. The program breaks each line apart, turns it into a Student object, and adds it to the roster. From there it can:
 
 - Print every student in a neat table
-- Catch bad email addresses (no `@`, no `.`, or a sneaky space in the middle)
+- Catch bad email addresses (no @ sign, no period, or a sneaky space in the middle)
 - Work out each student's average number of days per course
 - Show only the students in a certain degree program
 - Remove a student by ID, and say so politely if that student isn't there
 
 ## How it's put together
 
-- `main.cpp` has the sample students and a run through every feature.
-- `roster.h` and `roster.cpp` hold the `Roster` class, which reads, stores, removes, and prints students.
-- `student.h` and `student.cpp` hold the `Student` class with its getters, setters, and print method.
-- `degree.h` lists the three degree programs: `SECURITY`, `NETWORK`, and `SOFTWARE`.
+- main.cpp has the sample students and a run through every feature.
+- roster.h and roster.cpp hold the Roster class, which reads, stores, removes, and prints students.
+- student.h and student.cpp hold the Student class with its getters, setters, and print method.
+- degree.h lists the three degree programs: Security, Network, and Software.
 
 ## Running it
 
-If you have Visual Studio, open `RosterProject.sln` and press **Ctrl+F5**.
+If you have Visual Studio, open RosterProject.sln and press **Ctrl+F5**.
 
-If you'd rather use the command line with g++:
-
-```
-g++ main.cpp roster.cpp student.cpp -o roster
-./roster
-```
+If you'd rather use the command line, you can compile it with g++ by running g++ main.cpp roster.cpp student.cpp -o roster and then running ./roster to start the program.
