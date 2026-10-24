@@ -27,8 +27,8 @@ The student data starts out as plain comma-separated text. The program breaks ea
 
 If you have Visual Studio, open RosterProject.sln and press Ctrl+F5.
 
-If you'd rather use the command line, you can compile it with g++ by running:
-g++ main.cpp roster.cpp student.cpp -o roster
-and then running:
-./roster
+If you'd rather use the command line, you can compile it with g++ by running:\
+g++ main.cpp roster.cpp student.cpp -o roster\
+and then running:\
+./roster\
 to start the program.
