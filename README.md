@@ -18,12 +18,10 @@ The student data starts out as plain comma-separated text. The program breaks ea
 
 ## How it's put together
 
-| File | What's inside |
-| --- | --- |
-| `main.cpp` | The sample students and a run through every feature |
-| `roster.h` / `roster.cpp` | The `Roster` class, which reads, stores, removes, and prints students |
-| `student.h` / `student.cpp` | The `Student` class with its getters, setters, and print method |
-| `degree.h` | The three degree programs: `SECURITY`, `NETWORK`, and `SOFTWARE` |
+- `main.cpp` has the sample students and a run through every feature.
+- `roster.h` and `roster.cpp` hold the `Roster` class, which reads, stores, removes, and prints students.
+- `student.h` and `student.cpp` hold the `Student` class with its getters, setters, and print method.
+- `degree.h` lists the three degree programs: `SECURITY`, `NETWORK`, and `SOFTWARE`.
 
 ## Running it
 
@@ -35,7 +33,3 @@ If you'd rather use the command line with g++:
 g++ main.cpp roster.cpp student.cpp -o roster
 ./roster
 ```
-
-## What I learned
-
-The trickiest part was keeping track of where the last student in the array was. A couple of my loops stopped one student too early, so the last person kept going missing from the averages. Fixing that taught me to double-check every loop boundary. I also changed how removing a student works so the rest of the list stays in its original order instead of getting shuffled.
